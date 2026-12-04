@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="292" viewBox="0 0 1200 292" role="img" aria-labelledby="title">
+  <title id="title">Solune Bridge. Windows and Android.</title>
+  <rect width="1200" height="292" rx="28" fill="#F9F9F7"/>
+  <rect x="16" y="16" width="1168" height="260" rx="20" fill="#FEFEFE"/>
+  <rect x="98" y="105" width="82" height="82" rx="23" fill="#D97757"/>
+  <path d="M117 137h39l-9-9m14 27h-39l9 9" fill="none" stroke="#151515" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="219" y="147" fill="#151515" font-family="Segoe UI, Arial, sans-serif" font-size="67" font-weight="600">Solune Bridge</text>
+  <text x="223" y="194" fill="#20201F" font-family="Segoe UI, Arial, sans-serif" font-size="26">Windows and Android</text>
+</svg>
